@@ -1,0 +1,56 @@
+:root {
+    --color-1: rgb(204 63 51);
+    --color-2: rgb(228 242 255);
+    --color-3: rgb(255 255 255);
+    --color-4: rgb(120 36 30);
+}
+
+body {
+    background-color: var(--color-4);
+    font-family: Arial, "ui-sans-serif";
+    color: var(--color-3);
+    width: 95vw;
+    display: flex;
+    flex-direction: column;
+}
+
+#tophat {
+    color: var(--color-2);
+    text-align: center;
+}
+
+h1 {
+    font-weight: 750;
+    font-size: 4em;
+    font-family: "Source Han Sans JP", 'Times New Roman', Times, serif;
+}
+
+#seb {
+    max-height: 100vh;
+}
+
+#boxyboy {
+    max-width: 90vw;
+    display: grid;
+    grid-template-columns: 45vw 45vw;
+    align-self: center;
+
+    div {
+        margin: 6.7px;
+        border: solid 4px var(--color-3);
+        border-radius: 20px;
+        padding: 10px;
+        box-shadow: 4px 4px  var(--color-1);
+    }
+}
+
+
+img {
+    border: solid 4px var(--color-3);
+    border-radius: 20px;
+    padding: 4px;
+    box-shadow: 4px 4px  var(--color-1);
+    max-width: 100%;
+    max-height: 40vh;
+    aspect-ratio: auto;
+}
